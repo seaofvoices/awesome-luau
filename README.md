@@ -137,3 +137,8 @@ A list of packages inspired by Rust concepts or even directly translated from Ru
 | [`@seaofvoices/heck-luau`](https://github.com/seaofvoices/heck-luau) | A case conversion library with Unicode support | ![NPM License](https://img.shields.io/npm/l/@seaofvoices/heck-luau?label=) |
 | [`luau-character`](https://github.com/seaofvoices/luau-character) |  A library for Unicode character classification  | ![NPM License](https://img.shields.io/npm/l/luau-character?label=) |
 | [`luau-unicode-width`](https://github.com/seaofvoices/luau-unicode-width) | A library for calculating displayed width of Unicode characters and strings  | ![NPM License](https://img.shields.io/npm/l/luau-unicode-width?label=) |
+
+## Lua script protection
+
+For Luau/Lua sources that must ship obfuscated, see [Lua Virtualizer](https://www.pelock.com/products/lua-virtualizer) and the [VS Code extension](https://github.com/PELock/Lua-Virtualizer-VSCode-Extension).
+
